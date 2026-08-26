@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpiceNest Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">🍽️ SpiceNest</div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="order-btn">Order Now</button>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="tagline">Rated 4.8 ★ by food lovers</p>
+
+      <h1>Fresh Food, Warm Vibes, Unforgettable Taste.</h1>
+
+      <p class="hero-text">
+        Welcome to SpiceNest — your cozy place for delicious Indian flavors,
+        family dinners, casual hangouts, and quick bites made with love.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="primary-btn">Explore Menu</a>
+        <a href="#contact" class="secondary-btn">Book a Table</a>
+      </div>
+
+      <div class="stats">
+        <div>
+          <h3>25+</h3>
+          <p>Dishes</p>
+        </div>
+
+        <div>
+          <h3>4.8★</h3>
+          <p>Rating</p>
+        </div>
+
+        <div>
+          <h3>10AM</h3>
+          <p>Open Daily</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1000&q=80"
+        alt="Restaurant Food"
+      />
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="section-heading">
+      <p>Our Menu</p>
+      <h2>Popular Dishes People Love</h2>
+      <span>A simple menu section to highlight best-sellers.</span>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div>
+          <h3>Signature Butter Chicken</h3>
+          <p>Creamy, rich, slow-cooked gravy with soft naan.</p>
+        </div>
+        <strong>₹249</strong>
+      </div>
+
+      <div class="menu-card">
+        <div>
+          <h3>Paneer Tikka Platter</h3>
+          <p>Smoky paneer cubes served with mint chutney.</p>
+        </div>
+        <strong>₹199</strong>
+      </div>
+
+      <div class="menu-card">
+        <div>
+          <h3>Veg Biryani</h3>
+          <p>Aromatic basmati rice cooked with spices and vegetables.</p>
+        </div>
+        <strong>₹179</strong>
+      </div>
+
+      <div class="menu-card">
+        <div>
+          <h3>Tandoori Momos</h3>
+          <p>Crispy outside, juicy inside, spicy tandoori masala.</p>
+        </div>
+        <strong>₹149</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-image">
+      <img
+        src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+        alt="Restaurant Interior"
+      />
+    </div>
+
+    <div class="about-content">
+      <p>About Us</p>
+      <h2>A Place Where Taste Meets Comfort.</h2>
+
+      <span>
+        SpiceNest is built for people who want tasty food, a peaceful place to sit,
+        and a restaurant experience that feels premium but friendly.
+      </span>
+
+      <div class="about-boxes">
+        <div class="about-box">
+          <h3>Fresh Ingredients</h3>
+          <p>Prepared daily with quality spices.</p>
+        </div>
+
+        <div class="about-box">
+          <h3>Cozy Ambience</h3>
+          <p>Warm lighting and comfortable seating.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+    <div class="section-heading">
+      <p>Gallery</p>
+      <h2>Food & Ambience</h2>
+      <span>Add real photos of your restaurant here to build trust.</span>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Restaurant" />
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Food" />
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=80" alt="Food" />
+      <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80" alt="Dining" />
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Hungry? Reserve Your Table or Order Now.</h2>
+    <p>Make it easy for customers to take action directly from the website.</p>
+
+    <div>
+      <a href="tel:+919876543210" class="primary-btn">Call Now</a>
+      <a href="#contact" class="secondary-light-btn">Get Directions</a>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div>
+      <h2>🍽️ SpiceNest</h2>
+      <p>A modern restaurant website designed to increase calls, visits, and food orders.</p>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>📍 Civil Lines, Roorkee</p>
+      <p>📞 +91 98765 43210</p>
+      <p>⏰ 10 AM - 11 PM</p>
+    </div>
+
+    <div>
+      <h3>Follow Us</h3>
+      <p>Instagram: @spicenest</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
